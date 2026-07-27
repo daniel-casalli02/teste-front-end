@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Aluno%20DS/Desktop/teste/src/app/not-found.jsx"],"sourcesContent":["im\n\nexport default function notfound () {   \n  return (\n    <div>\n      <h1 className={styles.titulo}>Erro 404</h1>\n    </div>\n  )\n}\n"],"names":["im","notfound","className","styles","titulo"],"mappings":";;;;;;AAAAA;AAEe,SAASC;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;YAAGC,WAAWC,OAAOC,MAAM;sBAAE;;;;;;;;;;;AAGpC"}}]
+}

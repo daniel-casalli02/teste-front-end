@@ -1,0 +1,22 @@
+/* [project]/src/app/page.module.css [app-client] (css) */
+.page-module___8aEwW__main {
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+}
+
+.page-module___8aEwW__titulo {
+  color: brown;
+  text-align: center;
+  align-items: center;
+  margin: 10px;
+}
+
+.page-module___8aEwW__texto {
+  text-align: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/*# sourceMappingURL=src_app_page_module_0cxh65o.css.map*/
