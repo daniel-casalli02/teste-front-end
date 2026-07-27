@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Aluno%20DS/Desktop/teste/src/app/not-found.module.css"],"sourcesContent":[".titulo{\n    padding: 10px;\n    margin: 10px;\n    align-items: center;\n    text-align: center;\n    color: red;\n}\n\n.body{\n    background-color: black;\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAQA"}}]
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Aluno%20DS/Desktop/teste/src/app/not-found.module.css"],"sourcesContent":[".titulo{\n    padding: 10px;\n    margin: 10px;\n    align-items: center;\n    text-align: center;\n    color: red;\n}\n.notFound{\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    padding: 10px;\n    margin: 50px;\n    border-radius: 10px;\n}\n\n.link{\n    margin-top: 5px;\n    text-align: center;\n    padding: 5px;\n    align-items: center;\n    color:rgb(236, 234, 231);\n    background-color: #585252;\n    border-radius: 10px;\n}\n\n.container{\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    padding: 10px;\n    margin: 50px;\n    background-color: #585252;\n    border-radius: 10px;\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAOA;;;;;;;;;AASA;;;;;;;;;;AAUA"}}]
 }

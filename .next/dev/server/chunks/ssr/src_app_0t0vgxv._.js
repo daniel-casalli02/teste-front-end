@@ -2,7 +2,6 @@ module.exports = [
 "[project]/src/app/not-found.module.css [app-rsc] (css module)", ((__turbopack_context__) => {
 
 __turbopack_context__.v({
-  "body": "not-found-module__HS70Aa__body",
   "titulo": "not-found-module__HS70Aa__titulo",
 });
 }),

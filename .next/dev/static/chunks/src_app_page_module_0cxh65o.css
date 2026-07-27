@@ -1,7 +1,11 @@
 /* [project]/src/app/page.module.css [app-client] (css) */
 .page-module___8aEwW__main {
+  background-color: #f5f5f5;
+  border-radius: 10px;
   flex-direction: column;
   align-items: center;
+  margin: 50px;
+  padding: 10px;
   display: flex;
 }
 
@@ -14,6 +18,7 @@
 
 .page-module___8aEwW__texto {
   text-align: center;
+  color: #555351;
   align-items: center;
   margin-top: 10px;
   padding: 10px;

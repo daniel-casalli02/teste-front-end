@@ -54,7 +54,7 @@ function Home() {
                 lineNumber: 6,
                 columnNumber: 13
             }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$page$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].texto,
                 children: "O Next.js é um framework web robusto baseado em React criado pela Vercel. Ele serve para adicionar estrutura, otimizações automáticas e recursos avançados — como renderização no servidor (SSR) e roteamento por arquivos — a projetos que utilizam componentes de interface do React.Principais Recursos e VantagensRenderização Híbrida: Suporte integrado para renderização no lado do servidor (SSR), geração estática (SSG) e renderização no cliente (CSR) conforme a necessidade de cada página.Roteamento Automático: O gerenciamento de rotas é feito de forma direta pela estrutura de pastas e arquivos do projeto, eliminando configurações manuais complexas.Otimização de Performance: Divisão automática de código e carregamento inteligente de imagens e recursos visuais.Recursos Full-stack: Permite criar rotas de API diretamente no backend da aplicação para conectar com serviços de forma segura."
             }, void 0, false, {
